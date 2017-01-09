@@ -1,4 +1,6 @@
-## Homepage
+## All pages
+
+These issues appear on all pages.
 
 
 ### [DevTools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
