@@ -3,7 +3,7 @@
 These issues appear on all pages.
 
 
-### [DevTools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
+### [aXe](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
 
 | Type | Error | Reasoning |
 | :--: | :---- | :-------- |
@@ -11,7 +11,7 @@ These issues appear on all pages.
 | ⚠️ | `<dt>` and `<dd>` elements must be contained by a `<dl>` | HTML 5.2 [allows wrapping](https://w3c.github.io/html/grouping-content.html#the-dl-element) `dt` and `dd` groups in `div` elements. |
 
 
-### [aXe](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
+### [DevTools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb)
 
 None!
 
