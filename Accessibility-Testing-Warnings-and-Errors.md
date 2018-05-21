@@ -7,8 +7,8 @@ These issues appear on all pages.
 
 | Type | Error | Reasoning |
 | :--: | :---- | :-------- |
-| ⚠️ | [Warning] Text elements should have a reasonable contrast ratio | False positive. These elements are intentionally not being visually displayed. |
-| ⚠️ | [Warning] These elements are focusable but either invisible or obscured by another element | False positive. These elements are intentionally not being visually displayed. |
+| ⚠️ | `<dl>` elements must only directly contain properly-ordered `<dt>` and `<dd>` groups, `<script>` or `<template>` elements | HTML 5.2 [allows wrapping](https://w3c.github.io/html/grouping-content.html#the-dl-element) `dt` and `dd` groups in `div` elements. |
+| ⚠️ | `<dt>` and `<dd>` elements must be contained by a `<dl>` | HTML 5.2 [allows wrapping](https://w3c.github.io/html/grouping-content.html#the-dl-element) `dt` and `dd` groups in `div` elements. |
 
 
 ### [aXe](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
